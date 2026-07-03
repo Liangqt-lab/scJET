@@ -1,0 +1,16 @@
+dataset: tms
+input_path:
+output_dir: reproducible_outputs
+seed: 11
+num_cells: 96
+num_genes: 64
+num_labels: 5
+patch_size: 16
+embed_dim: 64
+depth: 2
+num_heads: 4
+batch_size: 16
+epochs: 3
+learning_rate: 0.001
+ema_decay: 0.95
+label_key: cell_type

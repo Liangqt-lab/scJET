@@ -1,0 +1,26 @@
+name: reproducibility-smoke-test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile Python sources
+        run: |
+          python -m compileall scJET data metrics scripts_figures preprocess.py train.py sample.py evaluate.py
+      - name: Run dependency-free minimal pipeline
+        run: |
+          bash run_all.sh --demo
+      - name: Verify figure scripts
+        run: |
+          bash make_all_figures.sh
+          test -f reproducible_outputs/figures/fig1/Fig1f.svg
+          test -f reproducible_outputs/figures/fig2/Fig2c.svg
+          test -f reproducible_outputs/figures/extended_data/ExtFig1f.svg

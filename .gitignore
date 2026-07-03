@@ -1,0 +1,12 @@
+logs/
+reproducible_outputs/
+*.tmp
+*.resolved.json
+integrity_report.json
+.DS_Store
+figures/.DS_Store
+.env
+id_*
+*.pem
+*.key
+__pycache__/

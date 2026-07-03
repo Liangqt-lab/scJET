@@ -1,0 +1,198 @@
+{
+  "project": "scJET Nature Methods manuscript figures",
+  "created": "2026-07-03",
+  "description": "Manifest for manuscript SVG figure panels stored on remote HPC/AI servers. Credentials are intentionally not stored here.",
+  "servers": {
+    "server_a": {
+      "label": "Server A",
+      "user": "root",
+      "host": "connect.bjb1.seetacloud.com",
+      "port": 20973,
+      "password_env": "SCJET_SERVER_A_PASSWORD"
+    },
+    "server_b": {
+      "label": "Server B",
+      "user": "root",
+      "host": "connect.bjb2.seetacloud.com",
+      "port": 50451,
+      "password_env": "SCJET_SERVER_B_PASSWORD"
+    },
+    "server_c": {
+      "label": "Server C",
+      "user": "root",
+      "host": "connect.bjb2.seetacloud.com",
+      "port": 43354,
+      "password_env": "SCJET_SERVER_C_PASSWORD"
+    },
+    "server_d": {
+      "label": "Server D",
+      "user": "root",
+      "host": "connect.bjb2.seetacloud.com",
+      "port": 30591,
+      "password_env": "SCJET_SERVER_D_PASSWORD"
+    },
+    "server_e": {
+      "label": "Server E",
+      "user": "root",
+      "host": "connect.bjb2.seetacloud.com",
+      "port": 13772,
+      "password_env": "SCJET_SERVER_E_PASSWORD"
+    },
+    "server_f": {
+      "label": "Server F",
+      "user": "root",
+      "host": "connect.bjb2.seetacloud.com",
+      "port": 19164,
+      "password_env": "SCJET_SERVER_F_PASSWORD"
+    },
+    "server_g": {
+      "label": "Server G",
+      "user": "root",
+      "host": "connect.bjb2.seetacloud.com",
+      "port": 33924,
+      "password_env": "SCJET_SERVER_G_PASSWORD"
+    }
+  },
+  "figures": [
+    {
+      "figure_id": "Fig1d",
+      "server": "server_a",
+      "remote_path": "/root/visualization_patch_sensitivity_qc17786_v2/fig5_tradeoff_scatter_square_figure3_eval.svg",
+      "filename": "fig5_tradeoff_scatter_square_figure3_eval.svg",
+      "local_path": "figures/fig1/Fig1d.svg"
+    },
+    {
+      "figure_id": "Fig1e",
+      "server": "server_a",
+      "remote_path": "/root/scJET_figure3_eval_replots_qc17786/fig8_3d_surface_gene_rank20_figure3_eval.svg",
+      "filename": "fig8_3d_surface_gene_rank20_figure3_eval.svg",
+      "local_path": "figures/fig1/Fig1e.svg"
+    },
+    {
+      "figure_id": "Fig1f",
+      "server": "server_b",
+      "remote_path": "/root/FINAL_ANALYSIS/figures/ablation_radar_plot.svg",
+      "filename": "ablation_radar_plot.svg",
+      "local_path": "figures/fig1/Fig1f.svg"
+    },
+    {
+      "figure_id": "Fig1g",
+      "server": "server_b",
+      "remote_path": "/root/autodl-tmp/scjet_vae_latent_ablation/visualizations/01_key_metric_bars.svg",
+      "filename": "01_key_metric_bars.svg",
+      "local_path": "figures/fig1/Fig1g.svg"
+    },
+    {
+      "figure_id": "Fig1h",
+      "server": "server_c",
+      "remote_path": "/root/autodl-tmp/jit/outputs/fig2_cross_server_data_bundle_and_redraw_20260602_154315/figures_redrawn_v3_common17786/fig2_panel_a_pbmc68k_square_common17786.svg",
+      "filename": "fig2_panel_a_pbmc68k_square_common17786.svg",
+      "local_path": "figures/fig1/Fig1h.svg"
+    },
+    {
+      "figure_id": "Fig1i",
+      "server": "server_c",
+      "remote_path": "/root/autodl-tmp/jit/outputs/fig2_cross_server_data_bundle_and_redraw_20260602_154315/figures_redrawn_v3_common17786/fig2_panel_b_tms_square_common17786.svg",
+      "filename": "fig2_panel_b_tms_square_common17786.svg",
+      "local_path": "figures/fig1/Fig1i.svg"
+    },
+    {
+      "figure_id": "Fig1j",
+      "server": "server_c",
+      "remote_path": "/root/autodl-tmp/ipf_cell_atlas_scjet_tms_matched_ddp5_min500_20260702_1503/final_100k_panel_a_style_umap/ipf_panel_a_style_square_100k.svg",
+      "filename": "ipf_panel_a_style_square_100k.svg",
+      "local_path": "figures/fig1/Fig1j.svg"
+    },
+    {
+      "figure_id": "Fig2a",
+      "server": "server_d",
+      "remote_path": "/root/figure3_pbmc_tms_combined_replot/panel_abc_revision/strict_near_cluster_label_and_radar_refine/figures/figure3_panel_c_tms_real_square_strict_near_cluster_label_and_radar_refine.svg",
+      "filename": "figure3_panel_c_tms_real_square_strict_near_cluster_label_and_radar_refine.svg",
+      "local_path": "figures/fig2/Fig2a.svg"
+    },
+    {
+      "figure_id": "Fig2b",
+      "server": "server_d",
+      "remote_path": "/root/figure3_pbmc_tms_combined_replot/panel_abc_revision/strict_near_cluster_label_and_radar_refine/figures/figure3_panel_c_tms_generated_square_strict_near_cluster_label_and_radar_refine.svg",
+      "filename": "figure3_panel_c_tms_generated_square_strict_near_cluster_label_and_radar_refine.svg",
+      "local_path": "figures/fig2/Fig2b.svg"
+    },
+    {
+      "figure_id": "Fig2c",
+      "server": "server_e",
+      "remote_path": "/root/autodl-tmp/pbmc68k_benchmark_round3/figures_no_scldm/multipanel_v5/svg/pbmc68k_no_scldm_panel_a_square_redrawn_v5.svg",
+      "filename": "pbmc68k_no_scldm_panel_a_square_redrawn_v5.svg",
+      "local_path": "figures/fig2/Fig2c.svg"
+    },
+    {
+      "figure_id": "Fig2d",
+      "server": "server_f",
+      "remote_path": "/root/SCJET_FINAL_KEEP_DO_NOT_DELETE/figure_bioval_benchmark_v16/Figure_BiologicalValidation_PBMC68k_v16_panel_b_square_redrawn.svg",
+      "filename": "Figure_BiologicalValidation_PBMC68k_v16_panel_b_square_redrawn.svg",
+      "local_path": "figures/fig2/Fig2d.svg"
+    },
+    {
+      "figure_id": "Fig2e",
+      "server": "server_f",
+      "remote_path": "/root/SCJET_FINAL_KEEP_DO_NOT_DELETE/figure_bioval_benchmark_v16/Figure_BiologicalValidation_PBMC68k_v16_panel_c_square_redrawn.svg",
+      "filename": "Figure_BiologicalValidation_PBMC68k_v16_panel_c_square_redrawn.svg",
+      "local_path": "figures/fig2/Fig2e.svg"
+    },
+    {
+      "figure_id": "Fig2f",
+      "server": "server_f",
+      "remote_path": "/root/SCJET_FINAL_KEEP_DO_NOT_DELETE/figure_bioval_benchmark_v16/Figure_BiologicalValidation_PBMC68k_v16_panel_d_square_redrawn.svg",
+      "filename": "Figure_BiologicalValidation_PBMC68k_v16_panel_d_square_redrawn.svg",
+      "local_path": "figures/fig2/Fig2f.svg"
+    },
+    {
+      "figure_id": "Fig2g",
+      "server": "server_g",
+      "remote_path": "/root/autodl-tmp/scJET_final_visualization_final_layout_v5_tight/scJET_final_results_sixpanel_tight_panel_b_square_redrawn.svg",
+      "filename": "scJET_final_results_sixpanel_tight_panel_b_square_redrawn.svg",
+      "local_path": "figures/fig2/Fig2g.svg"
+    },
+    {
+      "figure_id": "Fig2h",
+      "server": "server_g",
+      "remote_path": "/root/autodl-tmp/scJET_final_visualization_final_layout_v5_tight/scJET_final_results_sixpanel_tight_panel_c_square_redrawn.svg",
+      "filename": "scJET_final_results_sixpanel_tight_panel_c_square_redrawn.svg",
+      "local_path": "figures/fig2/Fig2h.svg"
+    },
+    {
+      "figure_id": "Fig2i",
+      "server": "server_g",
+      "remote_path": "/root/autodl-tmp/scJET_final_visualization_final_layout_v5_tight/scJET_final_results_sixpanel_tight_panel_e_square_redrawn.svg",
+      "filename": "scJET_final_results_sixpanel_tight_panel_e_square_redrawn.svg",
+      "local_path": "figures/fig2/Fig2i.svg"
+    },
+    {
+      "figure_id": "Fig2j",
+      "server": "server_g",
+      "remote_path": "/root/autodl-tmp/scJET_final_visualization_final_layout_v5_tight/scJET_final_results_sixpanel_tight_panel_f_square_redrawn.svg",
+      "filename": "scJET_final_results_sixpanel_tight_panel_f_square_redrawn.svg",
+      "local_path": "figures/fig2/Fig2j.svg"
+    },
+    {
+      "figure_id": "ExtFig1a",
+      "server": "server_a",
+      "remote_path": "/root/scJET_final_full_distribution_figures/figA2_patch_full_distribution.svg",
+      "filename": "figA2_patch_full_distribution.svg",
+      "local_path": "figures/extended_data/ExtFig1a.svg"
+    },
+    {
+      "figure_id": "ExtFig1b",
+      "server": "server_a",
+      "remote_path": "/root/scJET_final_full_distribution_figures/figB2_gene_full_distribution.svg",
+      "filename": "figB2_gene_full_distribution.svg",
+      "local_path": "figures/extended_data/ExtFig1b.svg"
+    },
+    {
+      "figure_id": "ExtFig1c",
+      "server": "server_c",
+      "remote_path": "/root/autodl-tmp/jit/outputs/fig2_reduced_budget_scdiffusion_benchmark_20260602_182659/figures_reduced_budget17789_redrawn_final_v2/fig2_scjet_scvi_scdiffusion_reduced_budget_benchmark_abcd_redrawn_final_v2.svg",
+      "filename": "fig2_scjet_scvi_scdiffusion_reduced_budget_benchmark_abcd_redrawn_final_v2.svg",
+      "local_path": "figures/extended_data/ExtFig1c.svg"
+    }
+  ]
+}
